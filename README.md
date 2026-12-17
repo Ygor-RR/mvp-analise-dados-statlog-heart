@@ -6,7 +6,7 @@ MVP de análise exploratória e preparação de dados da base Statlog (Heart). O
 
 ## Notebook
 
-`YGOR RODRIGUES - Análise de Dados e Boas Práticas (40530010055_20260_02).ipynb`
+`YGOR_RODRIGUES_Análise_de_Dados_e_Boas_Práticas_(40530010055_20260_02)`
 
 ## Perguntas da análise
 
